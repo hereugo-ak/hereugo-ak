@@ -24,12 +24,15 @@ query($from: DateTime!, $to: DateTime!) {
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar { totalContributions }
     }
+    repositories(privacy: PUBLIC, ownerAffiliations: OWNER) {
+      totalCount
+    }
   }
 }
 """
 
 
-def authenticated_year_total(start: datetime, end: datetime) -> int:
+def authenticated_year_total(start: datetime, end: datetime) -> tuple[int, int]:
     token = os.environ.get("GITHUB_PROFILE_TOKEN")
     if not token:
         raise RuntimeError("GITHUB_PROFILE_TOKEN is required")
@@ -61,27 +64,33 @@ def authenticated_year_total(start: datetime, end: datetime) -> int:
         raise RuntimeError(json.dumps(body["errors"], separators=(",", ":")))
 
     try:
-        return int(
+        contributions = int(
             body["data"]["viewer"]["contributionsCollection"]
             ["contributionCalendar"]["totalContributions"]
         )
+        repositories = int(
+            body["data"]["viewer"]["repositories"]["totalCount"]
+        )
+        return contributions, repositories
     except (KeyError, TypeError, ValueError) as exc:
         raise RuntimeError(f"Unexpected GitHub response: {body}") from exc
 
 
-def build_stats_block(year_total: int, year: int, updated: str) -> str:
+def build_stats_block(year_total: int, repo_total: int, year: int) -> str:
     return f"""<!-- STATS:START -->
-<table>
+<table align="center" width="100%">
 <tr>
-<td align=\"center\" width=\"50%\">
-<h2>{year_total}</h2>
-<sub><b>CONTRIBUTIONS IN {year}</b></sub><br>
-<sub>GitHub native calendar · updated {updated}</sub>
+<td align="center" width="33%">
+<h3>{year_total:,}</h3>
+<sub><b>CONTRIBUTIONS IN {year}</b></sub>
 </td>
-<td align=\"center\" width=\"50%\">
-<h2>7</h2>
-<sub><b>PUBLIC REPOSITORIES</b></sub><br>
-<sub>owner-visible public repository count</sub>
+<td align="center" width="33%">
+<h3>{repo_total}</h3>
+<sub><b>PUBLIC REPOSITORIES</b></sub>
+</td>
+<td align="center" width="33%">
+<h3>03</h3>
+<sub><b>PRODUCTS LIVE</b></sub>
 </td>
 </tr>
 </table>
@@ -95,11 +104,10 @@ def main() -> None:
         return
 
     now = datetime.now(timezone.utc)
-    year_total = authenticated_year_total(
+    year_total, repo_total = authenticated_year_total(
         datetime(now.year, 1, 1, tzinfo=timezone.utc), now
     )
-    updated_date = now.strftime("%Y-%m-%d")
-    block = build_stats_block(year_total, now.year, updated_date)
+    block = build_stats_block(year_total, repo_total, now.year)
     text = README.read_text(encoding="utf-8")
 
     updated, replacements = re.subn(
