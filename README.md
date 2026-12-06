@@ -1,502 +1,237 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f23,30:1a1a2e,60:16213e,100:0f3460&height=160&section=header&text=MD%20ABUZAR%20SALIM&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Indie%20AI%20Developer%20·%20MBA%20·%20Builder%20by%20Instinct&descSize=16&descColor=a0a0b0&descAlignY=55&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,45:17243B,100:284C6D&height=220&section=header&text=ABUZAR%20SALIM&fontSize=48&fontColor=F5F7FA&fontAlignY=38&desc=INDEPENDENT%20AI%20BUILDER%20%E2%80%A2%20MBA%20%E2%80%A2%20PRODUCT%20SYSTEMS&descSize=14&descColor=C0CAD7&descAlignY=59&animation=fadeIn" width="100%" alt="Abuzar Salim — Independent AI Builder" />
 
-<br>
+<p>
+  <strong>PRODUCT THINKING × APPLIED AI × RESOURCEFUL ENGINEERING</strong>
+</p>
 
-<a href="https://github.com/hereugo-ak?tab=followers"><img src="https://img.shields.io/github/followers/hereugo-ak?style=for-the-badge&color=1a1a2e&labelColor=0f0f23" alt="followers" /></a>
-<img src="https://img.shields.io/badge/Contributions-1%2C462-2ea043?style=for-the-badge&logo=github&labelColor=0f0f23&color=2ea043" alt="contributions" />
-<a href="https://quantuminsights-seven.vercel.app/"><img src="https://img.shields.io/badge/Live-Quantum_Insights-00C896?style=for-the-badge&logo=vercel&labelColor=0f0f23&color=00C896" alt="live" /></a>
-<a href="https://enrollplus.vercel.app/"><img src="https://img.shields.io/badge/Live-Enroll%2B-58A6FF?style=for-the-badge&logo=vercel&labelColor=0f0f23&color=58A6FF" alt="enroll-live" /></a>
-<a href="https://github.com/hereugo-ak/Hyperion"><img src="https://img.shields.io/badge/Featured-Hyperion-9B59B6?style=for-the-badge&logo=github&labelColor=0f0f23&color=9B59B6" alt="hyperion" /></a>
-<img src="https://img.shields.io/badge/Status-Building-FF6B35?style=for-the-badge&labelColor=0f0f23&color=FF6B35" alt="status" />
-<img src="https://komarev.com/ghpvc/?username=hereugo-ak&color=58A6FF&style=for-the-badge&label=Profile%20Views" alt="profile-views" />
+<p>
+  I turn ambitious ideas into useful software — from multi-agent research systems and AI analytics to education platforms and financial intelligence tools.
+</p>
 
-<br><br>
+<p>
+  <a href="https://github.com/hereugo-ak?tab=followers"><img src="https://img.shields.io/github/followers/hereugo-ak?label=Followers&style=flat&color=26364B" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=hereugo-ak&style=flat&color=26364B&label=Profile%20views" alt="Profile views" />
+  <a href="https://quantuminsights-seven.vercel.app/"><img src="https://img.shields.io/badge/Quantum%20Insights-Live-147D72?style=flat" alt="Quantum Insights live" /></a>
+  <a href="https://enrollplus.vercel.app/"><img src="https://img.shields.io/badge/Enroll%2B-Live-356DA8?style=flat" alt="Enroll+ live" /></a>
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=MBA+turned+AI+product+builder.;7+public+repos.+3+years+on+GitHub.;1%2C462+contributions+in+2026.;Resource-constrained+by+design." alt="typing" />
+<p>
+  <a href="#selected-work">SELECTED WORK</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#toolkit">TOOLKIT</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#principles">PRINCIPLES</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#connect">CONNECT</a>
+</p>
 
 </div>
 
 ---
 
-### The Edge
+## Profile
 
-<div align="center">
+I’m an MBA-trained independent builder working across **AI systems, analytics, finance, and education technology**. My approach combines product judgment with code, AI-assisted workflows, and a bias toward shipping practical solutions.
+
+I’m especially interested in systems that do more than generate output: systems that can coordinate specialist agents, work with evidence, explain their conclusions, and deliver something people can actually use.
 
 <table>
-<tr>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/MBA-Non_tech_background-9B59B6?style=for-the-badge&labelColor=0f0f23&color=9B59B6" alt="mba" />
-
-<br><br>
-
-**Knows enough code.**
-
-The rest is no-code tools, AI as co-pilot, and instinct for what real users need.
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/Resource_Constraint-Is_the_strategy-FF6B35?style=for-the-badge&labelColor=0f0f23&color=FF6B35" alt="constraint" />
-
-<br><br>
-
-**MBA taught me to solve problems with what exists, not what should exist.**
-
-While CS grads debate framework choices, I ship. While bootcamp grads build todo apps, I deploy multi-agent systems to production.
-
-</td>
-</tr>
+  <tr>
+    <td width="25%" align="center">
+      <h2>05</h2>
+      <sub>PRODUCT BUILDS</sub>
+    </td>
+    <td width="25%" align="center">
+      <h2>02</h2>
+      <sub>LIVE PRODUCTS</sub>
+    </td>
+    <td width="25%" align="center">
+      <h2>07</h2>
+      <sub>PUBLIC REPOSITORIES</sub>
+    </td>
+    <td width="25%" align="center">
+      <h2>1,462</h2>
+      <sub>2026 CONTRIBUTION SNAPSHOT*</sub>
+    </td>
+  </tr>
 </table>
 
-<br>
+<sub>*Contribution figure retained from the profile snapshot in the previous README. Visit the live GitHub calendar for the current total.</sub>
+
+---
+
+## Selected Work
+
+A selection of products and systems built around real workflows, not demo-only features.
+
+### 01 — Hyperion
+
+**Multi-Agent Consulting Intelligence** · <a href="https://github.com/hereugo-ak/Hyperion">View repository ↗</a>
+
+> Many minds. One reading.
+
+A research and delivery operating system for complex business questions. Hyperion scopes an engagement, assembles the expertise a question needs, maintains a traceable evidence trail, and applies quality gates before delivery.
+
+| System | What it does |
+|:--|:--|
+| **20-agent runtime** | Orchestrators, specialist agents, support agents, and delivery agents assembled around the task |
+| **Evidence layer** | Corpus preflight, retrieval fallbacks, and a run-scoped evidence ledger |
+| **Quality gates** | Synthesis, fact checking, contradiction handling, and targeted gap closure |
+| **Delivery engine** | Charts, layout, embedded fonts, and audited 300-DPI PDF output |
+| **Capacity-aware routing** | Provider-family routing with tiering, budgets, wait gates, and circuit breakers |
+
+<sub>20 agents&nbsp; · &nbsp;176 Python modules&nbsp; · &nbsp;149 test files&nbsp; · &nbsp;300-DPI PDF delivery</sub>
+
+<sub>Stack: `Python 3.12` `Pydantic` `Textual` `SQLite` `Playwright` `Docker` `Mermaid`</sub>
+
+---
+
+### 02 — Quantum Insights
+
+**AI Analytics Workbench** · <a href="https://quantuminsights-seven.vercel.app/">Open live product ↗</a> · <a href="https://github.com/hereugo-ak/quantum-insightsAI">Source code ↗</a>
+
+> From raw data to a clearer point of view.
+
+A multi-agent analytics platform designed to investigate data, run analysis, and turn findings into dashboards and narratives. Its editor combines an infinite canvas, a broad chart library, configurable themes, and presentation mode.
+
+- **15+ agents** spanning data investigation, statistics, machine learning, forecasting, causal inference, narrative generation, and dashboard composition.
+- **7 model providers** with circuit breakers and automatic failover.
+- **24+ chart types** and **10 themes** in the dashboard editor.
+- **Financial intelligence layer** connected to the FORGE-X engine.
+- **Free-tier-oriented deployment** across Vercel, Render, and Hugging Face Spaces.
+
+<sub>Stack: `FastAPI` `React 19` `TypeScript` `PostgreSQL` `Redis` `Plotly.js` `Hugging Face Spaces`</sub>
+
+---
+
+### 03 — FORGE-X v4
+
+**Financial RAG & Quantitative Intelligence** · <a href="https://github.com/hereugo-ak/financial-rag">View repository ↗</a>
+
+> It does not need to predict every day. It needs to know when it has an edge.
+
+A quantitative intelligence system combining long-range market data, heterogeneous time-series models, regime-aware routing, calibrated uncertainty, and RAG-grounded explanations. It is designed as a decision-support layer, not a promise of trading returns.
+
+| Component | Approach |
+|:--|:--|
+| **Data foundation** | Multi-source financial and macro data spanning 2000 onward |
+| **Model layer** | Six model families, including TFT, gradient-boosted trees, BiLSTM, multi-scale time-series models, GNN, and Chronos |
+| **Ensemble** | 51 meta-features, stacked calibration, and regime-routed mixture-of-experts |
+| **Risk & uncertainty** | Triple-barrier labelling, meta-labelling, and conformal prediction intervals |
+| **Decision output** | Buy / Hold / Sell classification with uncertainty and the ability to abstain on low-conviction signals |
+
+<sub>73.6% reported achieved accuracy in the original project profile. See the repository for evaluation context.</sub>
+
+<sub>Stack: `Python` `scikit-learn` `PyTorch` `Supabase` `FastAPI` `Hugging Face Spaces`</sub>
+
+---
+
+### 04 — Enroll+ (VidyaPrayag)
+
+**AI-Powered School Management** · <a href="https://enrollplus.vercel.app/">Open live product ↗</a> · <a href="https://github.com/hereugo-ak/VidyaPrayag">Source code ↗</a>
+
+> One codebase. Five platforms. Built solo.
+
+A school management platform for administrators, teachers, and parents. It brings everyday school operations, communication, and AI-assisted workflows into one cross-platform system.
+
+- **Five targets:** Android, iOS, Web (Wasm), Desktop (JVM), and Server.
+- **18 scheduled jobs** for attendance workflows, summaries, library operations, transport tracking, report cards, fee reminders, and ID-card expiry.
+- **Six LLM providers** with circuit breakers and graceful degradation.
+- **Offline-first workflows** using a local database, an outbox pattern, and sync-on-reconnect.
+- **Communication integrations** including WhatsApp Cloud API, Firebase notifications, and SMS fallback.
+
+<sub>Stack: `Kotlin Multiplatform` `Compose` `Ktor` `Supabase` `Firebase` `Room` `Cloudflare R2`</sub>
+
+---
+
+### 05 — Telegram Job Bot
+
+**Autonomous Job-Application Workflow** · <sub>IN DEVELOPMENT</sub>
+
+A multi-agent workflow intended to bring job discovery, CV-based relevance scoring, and application progress into a Telegram interface. The planned pipeline includes listing aggregation, matching, browser-assisted application steps, and status notifications.
+
+<sub>Planned stack: `Python` `Playwright` `Telegram API` `LangChain` `Embedding-based matching`</sub>
+
+---
+
+## Toolkit
 
 <table>
-<tr>
-<td align="center" width="33%">
-<h3>₹0/day</h3>
-<sub>compute cost. 100% free-tier infra. production grade.</sub>
-</td>
-<td align="center" width="33%">
-<h3>5 products</h3>
-<sub>shipped. 2 live in production. built solo.</sub>
-</td>
-<td align="center" width="33%">
-<h3>7</h3>
-<sub><b>PUBLIC REPOS</b></sub><br>
-<sub>profile · Hyperion · VidyaPrayag · financial-rag · tooling</sub>
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>LANGUAGES & APPLICATIONS</strong><br/><br/>
+      `Kotlin` `Python` `TypeScript` `JavaScript` `SQL`<br/>
+      `Kotlin Multiplatform` `Compose` `React` `Vite` `Tailwind CSS`
+    </td>
+    <td width="50%" valign="top">
+      <strong>AI, DATA & RESEARCH</strong><br/><br/>
+      `Multi-agent systems` `RAG` `PyTorch` `scikit-learn`<br/>
+      `Pandas` `NumPy` `SciPy` `Plotly.js` `LLM orchestration`
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>BACKEND & DATA</strong><br/><br/>
+      `FastAPI` `Ktor` `PostgreSQL` `Supabase` `Redis`<br/>
+      `Firebase` `SQLite` `Room`
+    </td>
+    <td width="50%" valign="top">
+      <strong>INFRASTRUCTURE & DELIVERY</strong><br/><br/>
+      `Vercel` `Render` `Hugging Face Spaces` `Cloudflare R2`<br/>
+      `Docker` `Playwright` `GitHub Actions` `Gradle`
+    </td>
+  </tr>
 </table>
 
-<br>
+---
 
-**1,462 contributions in 2026.** Daily building across a growing portfolio. That is not someone farming green squares. That is a solo builder treating GitHub like the main office. Because it is.
+## Principles
+
+| Principle | How it shows up in the work |
+|:--|:--|
+| **Build around the problem** | Choose the simplest architecture that solves the actual user need. |
+| **Evidence before confidence** | Keep sources, assumptions, and conclusions inspectable. |
+| **Constraints are design inputs** | Make deliberate use of available infrastructure and tools. |
+| **Ship useful systems** | Prefer working products and clear delivery over impressive demos. |
+| **Use AI where it earns its place** | Apply AI to reduce friction or improve decisions, not as decoration. |
+
+<div align="center">
+
+> **Resource constraint is not a limitation. It is a design input.**
 
 </div>
 
 ---
 
-### By the Numbers
+## GitHub Activity
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="16%">
-<h3>1,462</h3>
-<sub><b>CONTRIBUTIONS IN 2026</b></sub><br>
-<sub>native GitHub calendar total</sub>
-</td>
-<td align="center" width="16%">
-<h3>58</h3>
-<sub><b>AUGUST COMMITS</b></sub><br>
-<sub>Hyperion activity feed</sub>
-</td>
-<td align="center" width="16%">
-<h3>5</h3>
-<sub><b>PRODUCTS</b></sub><br>
-<sub>shipped, not prototyped</sub>
-</td>
-<td align="center" width="16%">
-<h3>2</h3>
-<sub><b>LIVE</b></sub><br>
-<sub>in production now</sub>
-</td>
-<td align="center" width="16%">
-<h3>3</h3>
-<sub><b>YEARS ON GITHUB</b></sub><br>
-<sub>most of the growth in the last 12 months</sub>
-</td>
-<td align="center" width="16%">
-<h3>₹0</h3>
-<sub><b>COMPUTE COST</b></sub><br>
-<sub>100% free-tier infra</sub>
-</td>
-</tr>
-</table>
-
-<br>
-
-<table>
-<tr>
-<td align="center" width="50%">
-<sub><b>LIVE GITHUB ACTIVITY</b></sub><br>
-<sub>Open the native GitHub calendar below for the authoritative day-by-day view.</sub>
-</td>
-<td align="center" width="50%">
-<sub><b>PUBLIC BUILD PORTFOLIO</b></sub><br>
-<sub>7 public repos across product, research, and tooling. Featured builds include Hyperion, Enroll+, Quantum Insights, and FORGE-X.</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-### What I Build
-
-<br>
-
-<!-- PROJECT 1: HYPERION -->
-<div align="center">
-
-## [Hyperion — Multi-Agent Consulting Intelligence](https://github.com/hereugo-ak/Hyperion)
-
-<a href="https://github.com/hereugo-ak/Hyperion"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&labelColor=0f0f23&color=181717" alt="github" /></a>
-<img src="https://img.shields.io/badge/Status-Active-00C896?style=for-the-badge&labelColor=0f0f23&color=00C896" alt="status" />
-<img src="https://img.shields.io/badge/Agents-20-9B59B6?style=for-the-badge&labelColor=0f0f23&color=9B59B6" alt="agents" />
-<img src="https://img.shields.io/badge/Python_Modules-176-58A6FF?style=for-the-badge&labelColor=0f0f23&color=58A6FF" alt="modules" />
-<img src="https://img.shields.io/badge/Test_Files-149-FF6B35?style=for-the-badge&labelColor=0f0f23&color=FF6B35" alt="tests" />
-<img src="https://img.shields.io/badge/Delivery-300_DPI-FFD700?style=for-the-badge&labelColor=0f0f23&color=FFD700" alt="delivery" />
-
-</div>
-
-> *Many minds. One reading.*
-
-A research-and-delivery operating system for high-stakes business questions. Hyperion turns a question into a governed engagement: it scopes the work, assigns only the expertise the question warrants, preserves the trail from source to claim, and refuses to treat a draft as delivery.
-
-| | |
-|:---|:---|
-| **20-Agent Runtime** | 2 orchestrators, 12 specialists, 4 support agents, and 2 delivery agents assembled around the question—not a fixed prompt chain |
-| **Evidence First** | Corpus preflight, deterministic retrieval fallbacks, and a run-scoped evidence ledger keep every claim traceable |
-| **Quality Gates** | Synthesis, fact checking, contradiction handling, and a ten-dimension quality rubric create targeted gap closure before release |
-| **Delivery Engine** | Charts, layout, embedded fonts, and audited 300 DPI PDF output turn research into client-ready work |
-| **Free-Tier by Design** | A capacity-aware router spans five provider families with tiering, budgets, wait gates, and circuit breakers |
-
-<div align="center">
-
-`Python 3.12` · `Pydantic` · `Textual` · `SQLite` · `Playwright` · `Docker` · `Mermaid`
-
-</div>
-
----
-
-<!-- PROJECT 2: QUANTUM INSIGHTS -->
-<div align="center">
-
-## [Quantum Insights](https://quantuminsights-seven.vercel.app/)
-
-<a href="https://github.com/hereugo-ak/quantum-insightsAI"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&labelColor=0f0f23&color=181717" alt="github" /></a>
-<a href="https://quantuminsights-seven.vercel.app/"><img src="https://img.shields.io/badge/Website-Live-00C896?style=for-the-badge&logo=vercel&labelColor=0f0f23&color=00C896" alt="live" /></a>
-<img src="https://img.shields.io/badge/Figma_for_BI-00C896?style=for-the-badge&labelColor=0f0f23" alt="tagline" />
-<img src="https://img.shields.io/badge/Compute-₹0_per_day-58A6FF?style=for-the-badge&labelColor=0f0f23" alt="cost" />
-
-</div>
-
-> *"The first BI tool that makes every other BI tool feel broken."*
-
-Multi-agent AI analytics platform that does not just show data. It **reasons** about it. Live in production. 100% free-tier infrastructure.
-
-| | |
-|:---|:---|
-| **AI Agents** | 15+ autonomous agents: Data Detective, Statistical Analysis, ML, Forecasting, Causal Inference, Narrative Generation, Chart Builder, Dashboard Composer, SQL, Pivot, Pandas, Memory, Learning Classifier, Strategist |
-| **LLM Providers** | 7 providers with circuit breakers and auto-failover: Groq (800 tok/s), Cerebras (2000 tok/s), Gemini (1M ctx), DeepSeek, Cloudflare, HuggingFace, Fireworks |
-| **Dashboard Editor** | Infinite canvas, 24+ chart types, 10 premium themes, physics layout, presentation mode, glass morphism |
-| **Financial Layer** | FORGE-X v4 quantitative prediction engine (see below) |
-| **Infrastructure** | $0/month. Vercel + Render + HuggingFace Spaces. All free tier. Production grade. |
-
-<div align="center">
-
-`FastAPI` · `React 19` · `TypeScript` · `PostgreSQL` · `Redis` · `Plotly.js` · `HuggingFace Spaces`
-
-</div>
-
----
-
-<!-- PROJECT 3: FORGE-X -->
-<div align="center">
-
-## [FORGE-X v4 — Financial RAG](https://github.com/hereugo-ak/financial-rag)
-
-<a href="https://github.com/hereugo-ak/financial-rag"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&labelColor=0f0f23&color=181717" alt="github" /></a>
-<img src="https://img.shields.io/badge/Data_Since-2000-FFD700?style=for-the-badge&labelColor=0f0f23&color=FFD700" alt="data" />
-<img src="https://img.shields.io/badge/Accuracy-73.6%25-00C896?style=for-the-badge&labelColor=0f0f23&color=00C896" alt="accuracy" />
-<img src="https://img.shields.io/badge/Compute-₹0_per_day-58A6FF?style=for-the-badge&labelColor=0f0f23" alt="cost" />
-
-</div>
-
-> *Trained on 25+ years of financial data (since 2000). 73.6% achieved accuracy. Does not predict every day. It predicts **when it has an edge**.*
-
-A defensible financial intelligence system with four compounding moats. Not a trading bot. A **quantitative intelligence layer**.
-
-<div align="center">
-
-```
-  RAW OHLCV + MACRO DATA (since 2000, 25+ years)
-     |
-     +-- GFC '08 · Taper '13 · COVID '20 · '22 Hike Cycle
-     |   (every market regime seen and learned)
-     |
-     v
-  6 BASE MODELS
-     +-- TFT (Temporal Fusion Transformer)
-     +-- GBM (Gradient Boosted Trees)
-     +-- BiLSTM (Bidirectional Neural Net)
-     +-- TimeMixer / N-HiTS (Multi-scale Time Series)
-     +-- GNN (Graph Neural Network, cross-asset)
-     +-- Chronos (Pretrained Foundation Model)
-     |
-     v
-  51 META-FEATURES -> STACKED CALIBRATED ENSEMBLE
-     |
-     +-- Triple-barrier labelling + meta-labelling
-     +-- Cross-Asset Regime-Routed Mixture-of-Experts
-     +-- Conformal prediction intervals
-     +-- Isotonic / Platt calibration
-     |
-     v
-  BUY / HOLD / SELL + UNCERTAINTY
-     |
-     +-- 73.6% achieved accuracy
-     +-- Abstains on low-conviction signals
-```
-
-</div>
-
-| Moat | What it means |
-|:---|:---|
-| **Data** | 25+ years (since 2000) point-in-time-correct, multi-source, multi-market. Free to source, expensive to reconstruct |
-| **Label** | Triple-barrier + meta-labelling + regime tags + event de-noising. 80% of the edge lives here |
-| **Model** | Heterogeneous stacked ensemble with calibrated uncertainty + conformal intervals. Risk-aware sizing |
-| **Distribution** | RAG-grounded explanations turn a probability into a decision a human trusts |
-
-<div align="center">
-
-`Python` · `scikit-learn` · `PyTorch` · `Supabase` · `FastAPI` · `HuggingFace Spaces`
-
-</div>
-
----
-
-<!-- PROJECT 4: ENROLL+ -->
-<div align="center">
-
-## [Enroll+ (VidyaPrayag)](https://enrollplus.vercel.app/)
-
-<a href="https://github.com/hereugo-ak/VidyaPrayag"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&labelColor=0f0f23&color=181717" alt="github" /></a>
-<a href="https://enrollplus.vercel.app/"><img src="https://img.shields.io/badge/Website-Live-00C896?style=for-the-badge&logo=vercel&labelColor=0f0f23&color=00C896" alt="live" /></a>
-<img src="https://img.shields.io/badge/Platforms-5-58A6FF?style=for-the-badge&labelColor=0f0f23&color=58A6FF" alt="platforms" />
-<img src="https://img.shields.io/badge/Scheduled_Jobs-18-FF6B35?style=for-the-badge&labelColor=0f0f23&color=FF6B35" alt="jobs" />
-<img src="https://img.shields.io/badge/LLM_Providers-6-9B59B6?style=for-the-badge&labelColor=0f0f23&color=9B59B6" alt="llms" />
-<img src="https://img.shields.io/badge/Built_Solo-1_person-00C896?style=for-the-badge&labelColor=0f0f23&color=00C896" alt="solo" />
-
-</div>
-
-> *One codebase. Five platforms. 18 scheduled jobs. 6 LLM providers. Built solo.*
-
-Full-stack AI-powered school management platform serving Indian schools. Admin, Teacher, and Parent portals from a single Kotlin Multiplatform codebase.
-
-| | |
-|:---|:---|
-| **5 Platforms** | Android, iOS, Web (Wasm), Desktop (JVM), Server. One codebase, zero duplication |
-| **18 Scheduled Jobs** | PEWS attendance, daily AI summaries, library automation, transport tracking, report cards, fee reminders, ID card expiry |
-| **6 LLM Providers** | Groq, Cerebras, OpenRouter, Mistral, Gemini, NVIDIA NIM. Circuit breakers and graceful degradation |
-| **Communication** | WhatsApp Cloud API, Firebase push notifications, SMS fallback (Fast2SMS + MSG91) |
-| **Offline-First** | Room database, outbox pattern, sync-on-reconnect. Works without internet |
-| **17 External Services** | Supabase, Render, Firebase, Cloudflare R2, Vercel, 6 AI providers, WhatsApp, SMS gateways, SMTP, and more |
-
-<div align="center">
-
-`Kotlin Multiplatform` · `Compose` · `Ktor` · `Supabase` · `Firebase` · `Room` · `Cloudflare R2`
-
-</div>
-
----
-
-<!-- PROJECT 5: TELEGRAM JOB BOT -->
-<div align="center">
-
-## Telegram Job Bot
-
-<img src="https://img.shields.io/badge/Status-Coming_Soon-FF6B35?style=for-the-badge&labelColor=0f0f23&color=FF6B35" alt="status" />
-<img src="https://img.shields.io/badge/Agents-Multi_Agent-9B59B6?style=for-the-badge&labelColor=0f0f23&color=9B59B6" alt="agents" />
-<img src="https://img.shields.io/badge/Automation-Browser-58A6FF?style=for-the-badge&labelColor=0f0f23&color=58A6FF" alt="automation" />
-
-</div>
-
-> *Autonomous job application engine. Fetches, scores, and applies. No human in the loop.*
-
-Multi-agent system that automates the full job application pipeline on Telegram.
-
-| | |
-|:---|:---|
-| **Listing Aggregation** | Continuous ingestion from all major job platforms (LinkedIn, Naukri, Indeed, Glassdoor, AngelList). Normalized into a unified schema |
-| **Scoring Engine** | Semantic matching against user CV using embedding similarity + LLM-based relevance scoring. Ranks listings by fit score |
-| **Auto-Apply** | Browser automation submits applications using the user's CV and tailored responses. Headless Chromium with human-like interaction patterns |
-| **Anti-Detection** | Fingerprint randomization, behavioral jitter, request throttling, residential proxy rotation. Designed to operate within platform rate limits |
-| **Multi-Agent Architecture** | Scraper Agent (listings) -> Scorer Agent (ranking) -> Application Agent (submission) -> Monitor Agent (status tracking). Orchestrated via message queue |
-| **Telegram Interface** | Real-time notifications for new matches, application status updates, and interview scheduling. Full control via chat commands |
-
-<div align="center">
-
-`Python` · `Playwright` · `LangChain` · `Telegram API` · `Chromium` · `Proxy Rotation` · `Embedding Similarity`
-
-</div>
-
----
-
-### Tech Stack
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%"><strong>LANGUAGES</strong></td>
-<td align="center" width="25%"><strong>MOBILE</strong></td>
-<td align="center" width="25%"><strong>BACKEND</strong></td>
-<td align="center" width="25%"><strong>AI / ML</strong></td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /><br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /><br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><br>
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" /><br>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="KMP" /><br>
-<img src="https://img.shields.io/badge/Compose%20Multiplatform-3DDC84?style=flat-square&logo=jetpack-compose&logoColor=white" alt="Compose" /><br>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /><br>
-<img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white" alt="iOS" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /><br>
-<img src="https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white" alt="Ktor" /><br>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /><br>
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /><br>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /><br>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Multi--Agent%20Systems-9B59B6?style=flat-square&logoColor=white" alt="Multi-Agent" /><br>
-<img src="https://img.shields.io/badge/RAG-00C896?style=flat-square&logoColor=white" alt="RAG" /><br>
-<img src="https://img.shields.io/badge/Groq-F55000?style=flat-square&logoColor=white" alt="Groq" /><br>
-<img src="https://img.shields.io/badge/Cerebras-000000?style=flat-square&logoColor=white" alt="Cerebras" /><br>
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=google-gemini&logoColor=white" alt="Gemini" /><br>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
-</td>
-</tr>
-<tr>
-<td align="center" width="25%"><strong>CLOUD</strong></td>
-<td align="center" width="25%"><strong>TOOLS</strong></td>
-<td align="center" width="25%"><strong>DATA</strong></td>
-<td align="center" width="25%"><strong>FRONTEND</strong></td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white" alt="Render" /><br>
-<img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" alt="DigitalOcean" /><br>
-<img src="https://img.shields.io/badge/Cloudflare%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" /><br>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" /><br>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /><br>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /><br>
-<img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" /><br>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Plotly.js-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" /><br>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /><br>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /><br>
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" /><br>
-<img src="https://img.shields.io/badge/Vite%207-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /><br>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind" /><br>
-<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer" /><br>
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" alt="Three.js" />
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-<!-- STATS:START -->
-<table>
-<tr>
-<td align="center" width="50%">
-<h2>1,462</h2>
-<sub><b>CONTRIBUTIONS IN 2026</b></sub><br>
-<sub>native GitHub calendar total</sub>
-</td>
-<td align="center" width="50%">
-<h2>7</h2>
-<sub><b>PUBLIC REPOSITORIES</b></sub><br>
-<sub>owner-visible public repository count</sub>
-</td>
-</tr>
-</table>
-<!-- STATS:END -->
-
-<br>
-
-<a href="https://github.com/hereugo-ak?tab=overview&from=2026-01-01&to=2026-08-20">
-<img src="https://img.shields.io/badge/OPEN_LIVE_GITHUB_CALENDAR-1%2C462_contributions_in_2026-2ea043?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0f23" alt="open live GitHub calendar" />
+<a href="https://github.com/hereugo-ak?tab=overview&from=2026-01-01&to=2026-12-06">
+  <img src="https://img.shields.io/badge/VIEW_GITHUB_ACTIVITY-Open%20contribution%20calendar-26364B?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contribution calendar" />
 </a>
 
-<br>
+<br/><br/>
 
-<sub>Charts removed intentionally: third-party cards were returning stale public-only totals and did not match GitHub’s native calendar. The linked GitHub view is the source of truth.</sub>
-
-<br><br>
+<sub>The native GitHub contribution calendar is the source of truth. Third-party statistics cards are intentionally omitted to avoid stale or mismatched totals.</sub>
 
 </div>
 
 ---
 
-### Philosophy
+## Connect
 
 <div align="center">
 
-> *Resource constraint is not a limitation. It is the strategy.*
-> *MBA taught me to solve problems with what exists, not what should exist.*
+<a href="https://github.com/hereugo-ak"><img src="https://img.shields.io/badge/GitHub-hereugo--ak-202938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://quantuminsights-seven.vercel.app/"><img src="https://img.shields.io/badge/Quantum%20Insights-Visit%20product-147D72?style=for-the-badge&logo=vercel&logoColor=white" alt="Quantum Insights" /></a>
+<a href="https://enrollplus.vercel.app/"><img src="https://img.shields.io/badge/Enroll%2B-Visit%20product-356DA8?style=for-the-badge&logo=vercel&logoColor=white" alt="Enroll+" /></a>
 
 </div>
 
-| | |
-|:---|:---|
-| **Ship > Perfect** | Real users beat perfect architecture. Every time. |
-| **AI is a tool** | I build products that use AI where it actually helps, not where it looks cool |
-| **Non-tech is the edge** | I build for users, not for other developers. I do not know what is "impossible" so I just build it |
-| **Constraint breeds creativity** | ₹0/day compute forced me to architect better than $100/day would have. Limits are a feature |
-| **Instinct > theory** | The best solution is not the most elegant one. It is the one that ships and works |
-
----
-
-### Connect
-
 <div align="center">
 
-<a href="https://github.com/hereugo-ak"><img src="https://img.shields.io/badge/GitHub-hereugo--ak-181717?style=for-the-badge&logo=github&labelColor=0f0f23" alt="GitHub" /></a>
-<a href="https://quantuminsights-seven.vercel.app/"><img src="https://img.shields.io/badge/Quantum_Insights-Live-00C896?style=for-the-badge&logo=vercel&labelColor=0f0f23" alt="QI" /></a>
-<a href="https://enrollplus.vercel.app/"><img src="https://img.shields.io/badge/Enroll%2B-Live-58A6FF?style=for-the-badge&logo=vercel&labelColor=0f0f23" alt="Enroll+" /></a>
-<!-- <a href="https://linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&labelColor=0f0f23" alt="LinkedIn" /></a> -->
-<!-- <a href="https://twitter.com/your-handle"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&labelColor=0f0f23" alt="Twitter" /></a> -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:284C6D,55:17243B,100:090D18&height=110&section=footer" width="100%" alt="" />
 
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:16213e,100:1a1a2e&height=100&section=footer&fontSize=0&animation=fadeIn" width="100%" />
-
-<br>
-
-<sub>Built with AI, instinct, and refusal to quit.</sub>
+<sub>Built with curiosity, practical constraints, and a bias toward shipping.</sub>
 
 </div>
